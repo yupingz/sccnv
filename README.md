@@ -10,8 +10,8 @@ The method is described in [`docs/METHODS.md`](docs/METHODS.md); the tests and t
 
 ## Status
 
-Research code from one analysis project. 18 unit tests pass on simulated counts. On real data it has been tested on six prostate cancer cell lines (CCLE DNA copy number; the same object also holds PrEC, the normal reference, and PNT2, which has no DNA truth and is not scored), one lymph-node metastasis with tumour DNA (WA71), three healthy prostate donors, and seven primary tumours without DNA.
-No licence has been chosen yet; add one before making the repository public.
+18 unit tests pass on simulated counts. On real data it has been tested on six prostate cancer cell lines (CCLE DNA copy number; the same object also holds PrEC, the normal reference, and PNT2, which has no DNA truth and is not scored), one lymph-node metastasis with tumour DNA (WA71), three healthy prostate donors, and seven primary tumours without DNA.
+
 
 ## What the tests show
 
